@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Driftlight Survey — a space exploration game</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="chart" width="1280" height="720" aria-label="Driftlight Survey star chart"></canvas>
+  <div id="controls">
+    <button id="scanBtn" type="button">Scan site (E)</button>
+    <button id="dockBtn" type="button">Dock / refuel (F)</button>
+    <button id="pauseBtn" type="button">Pause (P)</button>
+    <button id="restartBtn" type="button">New survey (R)</button>
+  </div>
+  <p id="hint">Click a planet to plot a course · WASD / arrows thrust · E scan · F dock · survey all 8 sites, then return home</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
